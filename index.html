@@ -11,7 +11,7 @@
   body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; line-height: 1.5; }
   .wrap { max-width: 1200px; margin: auto; padding: 24px 16px 64px; }
   nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
-  nav b { font-size: 18px; }
+  nav b { font-size: 18px; display: flex; align-items: center; gap: 8px; }
   nav div { display: flex; gap: 8px; flex-wrap: wrap; }
   .btn { display: inline-block; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); color: var(--text); text-decoration: none; font-size: 14px; }
   .btn:hover { border-color: var(--muted); }
@@ -37,7 +37,7 @@
 
 <div class="wrap">
   <nav>
-    <b>🍓 Berry Bot Avatars</b>
+    <b class="brand"><img src="svg/berry.svg" alt="" width="32" height="32">Berry Bot Avatars</b>
     <div>
       <a class="btn" href="https://github.com/CyberXcyborg/berry-bot-avatars">GitHub</a>
       <a class="btn coffee" href="https://buymeacoffee.com/cyberxcyborg">☕ Buy me a coffee</a>
