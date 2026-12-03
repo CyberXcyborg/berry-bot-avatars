@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+<title>Pineapple</title>
+<defs>
+  <clipPath id="fa10c"><path d="M50 38 C64.4 38 76 49.6 76 64 C76 78.4 64.4 90 50 90 C35.6 90 24 78.4 24 64 C24 49.6 35.6 38 50 38 Z M40 40 L30 14 L44 28 L50 8 L56 28 L70 14 L60 40 Z"/></clipPath>
+  <linearGradient id="fa10g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa10r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa10s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa10b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa10s)"/>
+<g class="body">
+  <path d="M50 38 C64.4 38 76 49.6 76 64 C76 78.4 64.4 90 50 90 C35.6 90 24 78.4 24 64 C24 49.6 35.6 38 50 38 Z M40 40 L30 14 L44 28 L50 8 L56 28 L70 14 L60 40 Z" fill="#ffc300"/>
+  <g clip-path="url(#fa10c)">
+    <g filter="url(#fa10b)"><path d="M50 38 C64.4 38 76 49.6 76 64 C76 78.4 64.4 90 50 90 C35.6 90 24 78.4 24 64 C24 49.6 35.6 38 50 38 Z M40 40 L30 14 L44 28 L50 8 L56 28 L70 14 L60 40 Z" fill="#fff" opacity="0.6"/><path d="M50 38 C64.4 38 76 49.6 76 64 C76 78.4 64.4 90 50 90 C35.6 90 24 78.4 24 64 C24 49.6 35.6 38 50 38 Z M40 40 L30 14 L44 28 L50 8 L56 28 L70 14 L60 40 Z" fill="#ffc300" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa10r)"/>
+    <rect width="100" height="100" fill="url(#fa10g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(41 64)"><ellipse rx="1.9800000000000002" ry="4.5" fill="currentColor"/></g><g class="eye" transform="translate(59 64)"><ellipse rx="1.9800000000000002" ry="4.5" fill="currentColor"/></g></g>
+</g>
+</svg>

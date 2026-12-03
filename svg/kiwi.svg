@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+<title>Kiwi</title>
+<defs>
+  <clipPath id="fa14c"><path d="M50 22 C69.9 22 86 35.4 86 52 C86 68.6 69.9 82 50 82 C30.1 82 14 68.6 14 52 C14 35.4 30.1 22 50 22 Z"/></clipPath>
+  <linearGradient id="fa14g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa14r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa14s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa14b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa14s)"/>
+<g class="body">
+  <path d="M50 22 C69.9 22 86 35.4 86 52 C86 68.6 69.9 82 50 82 C30.1 82 14 68.6 14 52 C14 35.4 30.1 22 50 22 Z" fill="#8d6e3f"/>
+  <g clip-path="url(#fa14c)">
+    <g filter="url(#fa14b)"><path d="M50 22 C69.9 22 86 35.4 86 52 C86 68.6 69.9 82 50 82 C30.1 82 14 68.6 14 52 C14 35.4 30.1 22 50 22 Z" fill="#fff" opacity="0.6"/><path d="M50 22 C69.9 22 86 35.4 86 52 C86 68.6 69.9 82 50 82 C30.1 82 14 68.6 14 52 C14 35.4 30.1 22 50 22 Z" fill="#8d6e3f" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa14r)"/>
+    <rect width="100" height="100" fill="url(#fa14g)"/>
+  </g>
+  <g class="eyes" style="color:#ffffff"><g class="eye" transform="translate(38 52)"><path d="M-4 0 Q0 4 4 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></g><g class="eye" transform="translate(62 52)"><path d="M-4 0 Q0 4 4 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></g></g>
+</g>
+</svg>

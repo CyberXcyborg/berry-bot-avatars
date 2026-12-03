@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berry Bot Avatars</title>
+<style>
+  body { margin: 0; padding: 24px; background: #0b0b0c; font-family: Inter, system-ui, sans-serif; }
+  .card { position: relative; max-width: 1200px; aspect-ratio: 3 / 1; margin: auto; overflow: hidden;
+          background: #141416; border: 1px solid #26262a; border-radius: 24px; container-type: inline-size; }
+  .text { position: absolute; left: 6%; top: 50%; transform: translateY(-50%); color: #f4f4f5; }
+  h1 { margin: 0 0 1.2cqw; font-size: 5.6cqw; font-weight: 600; letter-spacing: -0.02em; }
+  p { margin: 0; font-size: 2cqw; line-height: 1.4; color: #9a9aa2; }
+  .bot { position: absolute; }
+</style>
+<div class="card"><div class="text"><h1></h1><p></p></div></div>
+<script type="module">
+  import { mountFruit } from "./fruit-avatar.js";
+  import { W, H, SIZE, TITLE, SUBTITLE, places } from "./banner.js";
+  const card = document.querySelector(".card");
+  card.querySelector("h1").textContent = TITLE;
+  card.querySelector("p").innerHTML = SUBTITLE.join("<br>");
+  const fruits = await (await fetch("fruits.json")).json();
+  for (const { fruit, x, y } of places(fruits)) {
+    const el = Object.assign(document.createElement("div"), { className: "bot" });
+    Object.assign(el.style, { left: `${(x / W) * 100}%`, top: `${(y / H) * 100}%`, width: `${(SIZE / W) * 100}%`, height: `${(SIZE / H) * 100}%` });
+    card.append(el);
+    mountFruit(el, fruit);
+  }
+</script>

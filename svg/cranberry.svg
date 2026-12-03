@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+<title>Cranberry</title>
+<defs>
+  <clipPath id="fa17c"><path d="M50 26 C66.6 26 80 39.4 80 56 C80 72.6 66.6 86 50 86 C33.4 86 20 72.6 20 56 C20 39.4 33.4 26 50 26 Z M48 26 C48 18 52 12 58 10 L60 13 C55 16 52 20 52 26 Z"/></clipPath>
+  <linearGradient id="fa17g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa17r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa17s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa17b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa17s)"/>
+<g class="body">
+  <path d="M50 26 C66.6 26 80 39.4 80 56 C80 72.6 66.6 86 50 86 C33.4 86 20 72.6 20 56 C20 39.4 33.4 26 50 26 Z M48 26 C48 18 52 12 58 10 L60 13 C55 16 52 20 52 26 Z" fill="#c2002f"/>
+  <g clip-path="url(#fa17c)">
+    <g filter="url(#fa17b)"><path d="M50 26 C66.6 26 80 39.4 80 56 C80 72.6 66.6 86 50 86 C33.4 86 20 72.6 20 56 C20 39.4 33.4 26 50 26 Z M48 26 C48 18 52 12 58 10 L60 13 C55 16 52 20 52 26 Z" fill="#fff" opacity="0.6"/><path d="M50 26 C66.6 26 80 39.4 80 56 C80 72.6 66.6 86 50 86 C33.4 86 20 72.6 20 56 C20 39.4 33.4 26 50 26 Z M48 26 C48 18 52 12 58 10 L60 13 C55 16 52 20 52 26 Z" fill="#c2002f" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa17r)"/>
+    <rect width="100" height="100" fill="url(#fa17g)"/>
+  </g>
+  <g class="eyes" style="color:#151515"><g class="eye" transform="translate(41 56)"><ellipse rx="2.2" ry="5" fill="currentColor"/></g><g class="eye" transform="translate(59 56)"><ellipse rx="2.2" ry="5" fill="currentColor"/></g></g>
+</g>
+</svg>

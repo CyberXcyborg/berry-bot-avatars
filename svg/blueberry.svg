@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+<title>Blueberry</title>
+<defs>
+  <clipPath id="fa11c"><path d="M50 20 C68.8 20 84 35.2 84 54 C84 72.8 68.8 88 50 88 C31.2 88 16 72.8 16 54 C16 35.2 31.2 20 50 20 Z M42 22 L46 14 L50 20 L54 14 L58 22 Z"/></clipPath>
+  <linearGradient id="fa11g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa11r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa11s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa11b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa11s)"/>
+<g class="body">
+  <path d="M50 20 C68.8 20 84 35.2 84 54 C84 72.8 68.8 88 50 88 C31.2 88 16 72.8 16 54 C16 35.2 31.2 20 50 20 Z M42 22 L46 14 L50 20 L54 14 L58 22 Z" fill="#3b5bdb"/>
+  <g clip-path="url(#fa11c)">
+    <g filter="url(#fa11b)"><path d="M50 20 C68.8 20 84 35.2 84 54 C84 72.8 68.8 88 50 88 C31.2 88 16 72.8 16 54 C16 35.2 31.2 20 50 20 Z M42 22 L46 14 L50 20 L54 14 L58 22 Z" fill="#fff" opacity="0.6"/><path d="M50 20 C68.8 20 84 35.2 84 54 C84 72.8 68.8 88 50 88 C31.2 88 16 72.8 16 54 C16 35.2 31.2 20 50 20 Z M42 22 L46 14 L50 20 L54 14 L58 22 Z" fill="#3b5bdb" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa11r)"/>
+    <rect width="100" height="100" fill="url(#fa11g)"/>
+  </g>
+  <g class="eyes" style="color:#ffffff"><g class="eye" transform="translate(40 56)"><circle r="5.720000000000001" fill="#fff"/><circle class="pupil" r="2.8600000000000003" fill="currentColor"/></g><g class="eye" transform="translate(60 56)"><circle r="5.720000000000001" fill="#fff"/><circle class="pupil" r="2.8600000000000003" fill="currentColor"/></g></g>
+</g>
+</svg>

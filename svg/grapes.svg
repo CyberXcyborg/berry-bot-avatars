@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+<title>Grapes</title>
+<defs>
+  <clipPath id="fa7c"><path d="M36 26 C43.7 26 50 32.3 50 40 C50 47.7 43.7 54 36 54 C28.3 54 22 47.7 22 40 C22 32.3 28.3 26 36 26 Z M64 26 C71.7 26 78 32.3 78 40 C78 47.7 71.7 54 64 54 C56.3 54 50 47.7 50 40 C50 32.3 56.3 26 64 26 Z M50 38 C62.2 38 72 47.8 72 60 C72 72.2 62.2 82 50 82 C37.8 82 28 72.2 28 60 C28 47.8 37.8 38 50 38 Z M50 20 C56.6 20 62 25.4 62 32 C62 38.6 56.6 44 50 44 C43.4 44 38 38.6 38 32 C38 25.4 43.4 20 50 20 Z M48 22 C48 16 50 12 54 8 L57 10 C54 14 52 18 52 22 Z"/></clipPath>
+  <linearGradient id="fa7g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa7r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa7s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa7b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa7s)"/>
+<g class="body">
+  <path d="M36 26 C43.7 26 50 32.3 50 40 C50 47.7 43.7 54 36 54 C28.3 54 22 47.7 22 40 C22 32.3 28.3 26 36 26 Z M64 26 C71.7 26 78 32.3 78 40 C78 47.7 71.7 54 64 54 C56.3 54 50 47.7 50 40 C50 32.3 56.3 26 64 26 Z M50 38 C62.2 38 72 47.8 72 60 C72 72.2 62.2 82 50 82 C37.8 82 28 72.2 28 60 C28 47.8 37.8 38 50 38 Z M50 20 C56.6 20 62 25.4 62 32 C62 38.6 56.6 44 50 44 C43.4 44 38 38.6 38 32 C38 25.4 43.4 20 50 20 Z M48 22 C48 16 50 12 54 8 L57 10 C54 14 52 18 52 22 Z" fill="#8e2de2"/>
+  <g clip-path="url(#fa7c)">
+    <g filter="url(#fa7b)"><path d="M36 26 C43.7 26 50 32.3 50 40 C50 47.7 43.7 54 36 54 C28.3 54 22 47.7 22 40 C22 32.3 28.3 26 36 26 Z M64 26 C71.7 26 78 32.3 78 40 C78 47.7 71.7 54 64 54 C56.3 54 50 47.7 50 40 C50 32.3 56.3 26 64 26 Z M50 38 C62.2 38 72 47.8 72 60 C72 72.2 62.2 82 50 82 C37.8 82 28 72.2 28 60 C28 47.8 37.8 38 50 38 Z M50 20 C56.6 20 62 25.4 62 32 C62 38.6 56.6 44 50 44 C43.4 44 38 38.6 38 32 C38 25.4 43.4 20 50 20 Z M48 22 C48 16 50 12 54 8 L57 10 C54 14 52 18 52 22 Z" fill="#fff" opacity="0.6"/><path d="M36 26 C43.7 26 50 32.3 50 40 C50 47.7 43.7 54 36 54 C28.3 54 22 47.7 22 40 C22 32.3 28.3 26 36 26 Z M64 26 C71.7 26 78 32.3 78 40 C78 47.7 71.7 54 64 54 C56.3 54 50 47.7 50 40 C50 32.3 56.3 26 64 26 Z M50 38 C62.2 38 72 47.8 72 60 C72 72.2 62.2 82 50 82 C37.8 82 28 72.2 28 60 C28 47.8 37.8 38 50 38 Z M50 20 C56.6 20 62 25.4 62 32 C62 38.6 56.6 44 50 44 C43.4 44 38 38.6 38 32 C38 25.4 43.4 20 50 20 Z M48 22 C48 16 50 12 54 8 L57 10 C54 14 52 18 52 22 Z" fill="#8e2de2" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa7r)"/>
+    <rect width="100" height="100" fill="url(#fa7g)"/>
+  </g>
+  <g class="eyes" style="color:#ffffff"><g class="eye" transform="translate(43 58)"><ellipse rx="3" ry="4.4" fill="currentColor"/><circle cx="-1" cy="-1.8" r="1.1" fill="#fff"/></g><g class="eye" transform="translate(57 58)"><ellipse rx="3" ry="4.4" fill="currentColor"/><circle cx="-1" cy="-1.8" r="1.1" fill="#fff"/></g></g>
+</g>
+</svg>

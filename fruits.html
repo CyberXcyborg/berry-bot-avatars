@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berry Bot Avatars</title>
+<style>
+  body { font-family: system-ui; background: #15161a; color: #eee; margin: 0; padding: 24px; }
+  main { display: flex; flex-wrap: wrap; gap: 24px; }
+  figure { margin: 0; text-align: center; }
+  .bot { width: 140px; height: 140px; }
+  a { color: #9cf; font-size: 12px; }
+</style>
+<main></main>
+<script type="module">
+  import { mountFruit } from "./fruit-avatar.js";
+  const fruits = await (await fetch("fruits.json")).json();
+  for (const f of fruits) {
+    const fig = document.createElement("figure");
+    fig.innerHTML = `<div class="bot"></div><figcaption>${f.name}<br><a href="svg/${f.id}.svg" download>SVG</a></figcaption>`;
+    document.querySelector("main").append(fig);
+    mountFruit(fig.querySelector(".bot"), f);
+  }
+</script>

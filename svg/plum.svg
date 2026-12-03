@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+<title>Plum</title>
+<defs>
+  <clipPath id="fa13c"><path d="M50 26 C67.7 26 82 39.4 82 56 C82 72.6 67.7 86 50 86 C32.3 86 18 72.6 18 56 C18 39.4 32.3 26 50 26 Z M49 26 C49 20 50 14 54 10 L57 12 C54 16 53 21 53 26 Z"/></clipPath>
+  <linearGradient id="fa13g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa13r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa13s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa13b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa13s)"/>
+<g class="body">
+  <path d="M50 26 C67.7 26 82 39.4 82 56 C82 72.6 67.7 86 50 86 C32.3 86 18 72.6 18 56 C18 39.4 32.3 26 50 26 Z M49 26 C49 20 50 14 54 10 L57 12 C54 16 53 21 53 26 Z" fill="#7b1fa2"/>
+  <g clip-path="url(#fa13c)">
+    <g filter="url(#fa13b)"><path d="M50 26 C67.7 26 82 39.4 82 56 C82 72.6 67.7 86 50 86 C32.3 86 18 72.6 18 56 C18 39.4 32.3 26 50 26 Z M49 26 C49 20 50 14 54 10 L57 12 C54 16 53 21 53 26 Z" fill="#fff" opacity="0.6"/><path d="M50 26 C67.7 26 82 39.4 82 56 C82 72.6 67.7 86 50 86 C32.3 86 18 72.6 18 56 C18 39.4 32.3 26 50 26 Z M49 26 C49 20 50 14 54 10 L57 12 C54 16 53 21 53 26 Z" fill="#7b1fa2" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa13r)"/>
+    <rect width="100" height="100" fill="url(#fa13g)"/>
+  </g>
+  <g class="eyes" style="color:#ffffff"><g class="eye" transform="translate(42 56)"><ellipse rx="3.5999999999999996" ry="5.28" fill="currentColor"/><circle cx="-1.2" cy="-2.16" r="1.32" fill="#fff"/></g><g class="eye" transform="translate(58 56)"><ellipse rx="3.5999999999999996" ry="5.28" fill="currentColor"/><circle cx="-1.2" cy="-2.16" r="1.32" fill="#fff"/></g></g>
+</g>
+</svg>

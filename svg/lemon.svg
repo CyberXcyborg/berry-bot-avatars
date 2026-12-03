@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+<title>Lemon</title>
+<defs>
+  <clipPath id="fa2c"><path d="M12 50 C12 48 14 46 16 45 C22 28 38 22 50 22 C62 22 78 28 84 45 C86 46 88 48 88 50 C88 52 86 54 84 55 C78 72 62 78 50 78 C38 78 22 72 16 55 C14 54 12 52 12 50 Z"/></clipPath>
+  <linearGradient id="fa2g" x1="0" y1="0" x2="0" y2="1"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+  <radialGradient id="fa2r" cx="0.35" cy="0.3" r="0.85">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.75" stop-color="#000" stop-opacity="0.12"/><stop offset="1" stop-color="#000" stop-opacity="0.4"/>
+  </radialGradient>
+  <filter id="fa2s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <filter id="fa2b" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+</defs>
+<ellipse class="shadow" cx="50" cy="94" rx="26" ry="3.5" fill="#000" opacity="0.35" filter="url(#fa2s)"/>
+<g class="body">
+  <path d="M12 50 C12 48 14 46 16 45 C22 28 38 22 50 22 C62 22 78 28 84 45 C86 46 88 48 88 50 C88 52 86 54 84 55 C78 72 62 78 50 78 C38 78 22 72 16 55 C14 54 12 52 12 50 Z" fill="#ffe01a"/>
+  <g clip-path="url(#fa2c)">
+    <g filter="url(#fa2b)"><path d="M12 50 C12 48 14 46 16 45 C22 28 38 22 50 22 C62 22 78 28 84 45 C86 46 88 48 88 50 C88 52 86 54 84 55 C78 72 62 78 50 78 C38 78 22 72 16 55 C14 54 12 52 12 50 Z" fill="#fff" opacity="0.6"/><path d="M12 50 C12 48 14 46 16 45 C22 28 38 22 50 22 C62 22 78 28 84 45 C86 46 88 48 88 50 C88 52 86 54 84 55 C78 72 62 78 50 78 C38 78 22 72 16 55 C14 54 12 52 12 50 Z" fill="#ffe01a" transform="translate(3.5 3.5)"/></g>
+    <rect width="100" height="100" fill="url(#fa2r)"/>
+    <rect width="100" height="100" fill="url(#fa2g)"/>
+  </g>
+  <g class="eyes" style="color:#3a2a00"><g class="eye" transform="translate(39 48)"><circle r="2.2399999999999998" fill="currentColor"/></g><g class="eye" transform="translate(61 48)"><circle r="2.2399999999999998" fill="currentColor"/></g></g>
+</g>
+</svg>
