@@ -41,3 +41,7 @@
 Open the pages through a local server (they load `fruits.json`), for example `python3 -m http.server`.
 
 Inspired by [Open Bot Avatar](https://github.com/DominikScholz/open-bot-avatar).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
