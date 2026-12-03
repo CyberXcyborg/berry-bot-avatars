@@ -42,6 +42,12 @@ Open the pages through a local server (they load `fruits.json`), for example `py
 
 Inspired by [Open Bot Avatar](https://github.com/DominikScholz/open-bot-avatar).
 
+## Support
+
+If you like Berry Bot Avatars, you can [buy me a coffee](https://buymeacoffee.com/cyberxcyborg).
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffdd00?logo=buymeacoffee&logoColor=000)](https://buymeacoffee.com/cyberxcyborg)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
