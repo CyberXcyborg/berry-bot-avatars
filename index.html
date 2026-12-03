@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berry Bot Avatars</title>
+<meta name="description" content="18 animated fruit and berry avatars with a tiny dependency-free renderer. Free and MIT licensed.">
+<link rel="icon" href="svg/berry.svg">
+<style>
+  :root { --bg: #0b0b0c; --card: #141416; --line: #26262a; --text: #f4f4f5; --muted: #9a9aa2; --accent: #ff1a4d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; line-height: 1.5; }
+  .wrap { max-width: 1200px; margin: auto; padding: 24px 16px 64px; }
+  nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+  nav b { font-size: 18px; }
+  nav div { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); color: var(--text); text-decoration: none; font-size: 14px; }
+  .btn:hover { border-color: var(--muted); }
+  .btn.coffee { background: #ffdd00; color: #000; border-color: #ffdd00; font-weight: 600; }
+  .card { position: relative; aspect-ratio: 3 / 1; overflow: hidden; background: var(--card);
+          border: 1px solid var(--line); border-radius: 24px; container-type: inline-size; }
+  .text { position: absolute; left: 6%; top: 50%; transform: translateY(-50%); }
+  h1 { margin: 0 0 1.2cqw; font-size: 5.6cqw; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; }
+  .card p { margin: 0; font-size: 2cqw; line-height: 1.4; color: var(--muted); }
+  .card .bot { position: absolute; }
+  h2 { margin: 56px 0 8px; font-size: 26px; letter-spacing: -0.01em; }
+  .lead { margin: 0 0 24px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 16px; }
+  figure { margin: 0; padding: 16px 8px 12px; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
+  figure .bot { width: 100%; aspect-ratio: 1; max-width: 120px; margin: auto; }
+  figcaption { margin-top: 8px; font-size: 14px; }
+  figcaption a { display: block; color: var(--muted); font-size: 12px; }
+  pre { margin: 0; padding: 16px; overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 12px; font-size: 13px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--text); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+  <nav>
+    <b>🍓 Berry Bot Avatars</b>
+    <div>
+      <a class="btn" href="https://github.com/CyberXcyborg/berry-bot-avatars">GitHub</a>
+      <a class="btn coffee" href="https://buymeacoffee.com/cyberxcyborg">☕ Buy me a coffee</a>
+    </div>
+  </nav>
+
+  <div class="card" id="hero"><div class="text"><h1></h1><p></p></div></div>
+
+  <h2>All fruits</h2>
+  <p class="lead">They bounce, blink and look at your mouse. Download any one as an SVG.</p>
+  <div class="grid" id="grid"></div>
+
+  <h2>Use one</h2>
+  <p class="lead">No dependencies. Copy <code>fruit-avatar.js</code> and <code>fruits.json</code> into your project.</p>
+  <pre><code>&lt;div id="bot" style="width:120px;height:120px"&gt;&lt;/div&gt;
+&lt;script type="module"&gt;
+  import { mountFruit } from "./fruit-avatar.js";
+  const fruits = await (await fetch("fruits.json")).json();
+  mountFruit(document.querySelector("#bot"), fruits.find((f) =&gt; f.id === "berry"));
+&lt;/script&gt;</code></pre>
+
+  <footer>
+    MIT licensed · Made by <a href="https://github.com/CyberXcyborg">CyberXcyborg</a> ·
+    Inspired by <a href="https://github.com/DominikScholz/open-bot-avatar">Open Bot Avatar</a>
+  </footer>
+</div>
+
+<script type="module">
+  import { mountFruit } from "./fruit-avatar.js";
+  import { W, H, SIZE, TITLE, SUBTITLE, places } from "./banner.js";
+  const fruits = await (await fetch("fruits.json")).json();
+
+  const hero = document.querySelector("#hero");
+  hero.querySelector("h1").textContent = TITLE;
+  hero.querySelector("p").innerHTML = SUBTITLE.join("<br>");
+  for (const { fruit, x, y } of places(fruits)) {
+    const el = Object.assign(document.createElement("div"), { className: "bot" });
+    Object.assign(el.style, { left: `${(x / W) * 100}%`, top: `${(y / H) * 100}%`, width: `${(SIZE / W) * 100}%`, height: `${(SIZE / H) * 100}%` });
+    hero.append(el);
+    mountFruit(el, fruit);
+  }
+
+  const grid = document.querySelector("#grid");
+  for (const f of fruits) {
+    const fig = document.createElement("figure");
+    fig.innerHTML = `<div class="bot"></div><figcaption>${f.name}<a href="svg/${f.id}.svg" download>Download SVG</a></figcaption>`;
+    grid.append(fig);
+    mountFruit(fig.querySelector(".bot"), f);
+  }
+</script>
+</html>

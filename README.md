@@ -4,6 +4,8 @@
 
 18 animated fruit and berry avatars with a tiny renderer of their own. No dependencies.
 
+**Website:** https://cyberxcyborg.github.io/berry-bot-avatars/
+
 - **Live:** they bounce, sway, blink, and look at your mouse.
 - **Static:** one SVG per fruit in [`svg/`](svg), plus [`banner.svg`](banner.svg).
 
